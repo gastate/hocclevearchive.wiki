@@ -10,22 +10,22 @@ Identified Tags:
         - 'poem', 'lg', 'l', 'seg'
 
 Identified Attributes:
-    id           :   The poem's identification name and number.
+    id         :   The poem's identification name and number.
                       Appears at the top of an xml file.
     
     type       :   Denotes the structural purpose of a given block.
                       Either "stanza" or "word".
     
-    n            :   Marks the stanza number if prefaced by type="stanza" and the line number otherwise.
+    n          :   Marks the stanza number if prefaced by type="stanza" and the line number otherwise.
     
-    rhyme    :   This labels a given stanza's rhyme scheme. 
+    rhyme      :   This labels a given stanza's rhyme scheme. 
                       It will always be listed inside of an <lg> tag and will be prefaced by tyep="stanza". 
                       The only rhyme schemes used are: 'royal', 'ababbcbc', 'aabaabbab', 'ababbcc', 'ababbcbbc', 'aa'.
     
-    me_root :   Shows the midieval root of a given word. 
+    me_root    :   Shows the midieval root of a given word. 
                       Always occurs within a <seg> tag prefaced by type="word".
     
-    pos         :   Part of speech. 
+    pos        :   Part of speech. 
                        There are many specific types which are indexed, and their categorization should be discussed further. 
                        For example there are many varieties of nouns; some denoted by 'n', and others denoted with modifiers like 'n%pl'.
 
