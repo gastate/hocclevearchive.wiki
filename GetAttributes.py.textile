@@ -1,4 +1,4 @@
-from HTMLParser import HTMLParser
+<code>from HTMLParser import HTMLParser
 import urllib
 
 class ParseAttributes(HTMLParser):
@@ -31,7 +31,7 @@ globalPosArr = []
 parser = ParseAttributes()
 
 # Opens all 33 poems from the web and searches for unique tags
-for i in range(1, 34):
+for i in range(1, 40):
     url = 'http://hoccleve.laits.utexas.edu/output' + str(i) + '.xml'
     xml = urllib.urlopen(url)
     parser.feed(xml.read())
@@ -67,4 +67,4 @@ print "\nRhyme Schemes:"
 print globalRhymeArr
 
 print "\nParts of Speech:"
-print globalPosArr
+print globalPosArr</code>
