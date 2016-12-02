@@ -9,3 +9,7 @@ In this GitWiki, we hope to explain how the project operates and share the use o
 ## How the System Works
 
 The intended use for the project is to present a page with a list of the documents (which are stored in an XML format) and when the user selects the poem, the page is rewritten in a document layout of the poem's content.
+
+From here, the user can highlight a word, right click, and select to either search the current poem, or the entire lexicon for that word and where it appears. Once a selection is clicked - a small window will appear displaying the results.
+
+**It's important to note though, the higher the occurrence of a word, the longer the time needed to search and return the values.**
