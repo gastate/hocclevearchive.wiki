@@ -10,5 +10,6 @@
 ####[JQuery](https://github.com/gastate/hocclevearchive/wiki/Libraries#jquery)
 
 #XML
+####[XML File Setup](https://github.com/gastate/hocclevearchive/wiki/XML#xml-file-setup)
 
 #JavaScript
