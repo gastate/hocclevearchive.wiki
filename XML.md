@@ -1,3 +1,19 @@
+#XML File Setup
+
+There are two directories of XML (New and Old), of course we're using the "new" directory files, we have a series of tags that layers each poem's section, line, and then word.
+
+    <Poem id="1">
+        <lg type="stanza" n="1" rhyme="royal">
+            <l n="1">
+                <seg type="word" me_root="person" pos="n">person</seg>
+            </l>
+        </lg>
+    </poem>
+
+Each tag is described and defined in the section below added by Madison.
+
+--
+
 Hello Russell,
 
 I've analyzed the Hoccleve XML files, and these are my notes:
